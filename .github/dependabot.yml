@@ -26,6 +26,13 @@ updates:
     commit-message:
       prefix: 'chore'
       include: 'scope'
+    # TypeScript is installed through npm aliases (TypeScript 7 as
+    # `@typescript/native`, the TypeScript 6 API as `typescript`), which
+    # Dependabot does not handle well: update these two by hand. Remove this
+    # once typescript-eslint supports TypeScript >= 7.1 and the aliases are gone.
+    ignore:
+      - dependency-name: 'typescript'
+      - dependency-name: '@typescript/native'
     groups:
       unit-test:
         patterns:
