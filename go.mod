@@ -3,7 +3,7 @@ module github.com/ludovicm67/grafana-sparql
 go 1.27.4
 
 require (
-	github.com/grafana/grafana-plugin-sdk-go v0.303.2
+	github.com/grafana/grafana-plugin-sdk-go v0.303.3
 	github.com/knakk/sparql v0.0.0-20240119140508-255b851aa040
 )
 
